@@ -1,4 +1,3 @@
-# ai-training-evaluation-portfolio
 # AI Training, Data Annotation & Evaluation Portfolio
 
 **Owner:** Aadi Hussain  
